@@ -2,7 +2,7 @@
 // import Map from "./concepts/map_in_react/map";
 // import DefaultParent from "./concepts/default Props (error handeling)/DefaultParent";
 import "./index.css"
-import FromHandeling from "./concepts/fromHandlingInReact/FromHandeling";
+
 import CleanUp from "./concepts/hooks/CleanUp";
 import CounterStateHook from "./concepts/hooks/counterStateHook";
 import Demo_Sibling from "./concepts/hooks/Demo_Sibling";
@@ -15,7 +15,8 @@ import LoginForm from "./concepts/formPractice/LoginForm";
 // import Ternary_Conditional_Redering from "./concepts/conditional_rendering/Ternary_Conditional_Redering";
 // import Jsx from "./concepts/jsx/Jsx";
 // import Jsx_expression from "./concepts/jsx_expression/Jsx_expression";
-
+import FormHandeling from "./concepts/fromHandlingInReact/controlledForm/FormHandeling";
+import FormHandle from "./concepts/fromHandlingInReact/controlledForm/FormHandle";
 
 // same name as file name
 
@@ -36,9 +37,11 @@ const App = () => {
       {/* <CleanUp/> */}
 
       {/* <Tailwind/> */}
-      {/* <FromHandeling/> */}
+        {/* <FormHandeling/> */}
+        <FormHandle/>
       {/* <RegistrationForm/> */}
       {/* <LoginForm/>/ */}
+
     </div>
   );
 };

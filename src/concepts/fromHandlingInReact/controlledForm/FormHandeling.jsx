@@ -1,6 +1,6 @@
 import { use, useState } from "react";
 
-const FromHandeling = () => {
+const FormHandeling = () => {
   const [userDeatils, setUserDetails] = useState({
     name: "",
     email: "",
@@ -22,10 +22,10 @@ const FromHandeling = () => {
     alert(JSON.stringify(userDeatils));
   }
   return (
-    <div className="w-full h-screen  text-center flex items-center justify-center">
-      <form className="  w-[400px] bg-red-500 m-auto px-3 flex justify-center items-center flex-col gap-[20px]  rounded py-2 shadow-2xl">
+    <div className="w-full h-screen  text-center flex items-center justify-center ">
+      <form className="  w-[400px] bg-red-500 m-auto px-3 flex justify-center items-center flex-col gap-[20px]  border-2 border-black rounded py-2 shadow-2xl">
         <input
-          className="p-2 text-l w-full focus:outline-0"
+          className="p-2 text-l w-full focus:outline-0 border-b-1"
           type="text"
           placeholder="Username"
           value={userDeatils.name}
@@ -37,7 +37,7 @@ const FromHandeling = () => {
           }}
         />
         <input
-          className="p-2 text-l w-full focus:outline-0"
+          className="p-2 text-l w-full focus:outline-0  border-b-1"
           type="text"
           placeholder="Email"
           value={userDeatils.email}
@@ -49,7 +49,7 @@ const FromHandeling = () => {
           }}
         />
         <input
-          className="p-2 text-l w-full focus:outline-0"
+          className="p-2 text-l w-full focus:outline-0  border-b-1"
           type="password"
           placeholder="Password"
           value={userDeatils.password}
@@ -61,7 +61,7 @@ const FromHandeling = () => {
           }}
         />
         <input
-          className="p-2 text-l w-full focus:outline-0"
+          className="p-2 text-l w-full focus:outline-0  border-b-1"
           type="password"
           placeholder="Confirm Password"
           value={userDeatils.confirmPassword}
@@ -83,4 +83,4 @@ const FromHandeling = () => {
   );
 };
 
-export default FromHandeling;
+export default FormHandeling;
